@@ -1,0 +1,134 @@
+{
+  "manifest_version": "2.0.0",
+  "groups": [
+    {
+      "group": "NanaZip",
+      "folder": "nanazip",
+      "version": "7.0.2610.2",
+      "base_url": "https://github.com/Hargriv/h-k-s-binaries/releases/download/binaries/",
+      "files": [
+        "K7Base.dll",
+        "K7User.dll",
+        "Mile.Xaml.Styles.SunValley.xbf",
+        "NanaZip.Codecs.dll",
+        "NanaZip.Core.Console.sfx",
+        "NanaZip.Core.dll",
+        "NanaZip.Core.Windows.sfx",
+        "NanaZip.Modern.dll",
+        "NanaZip.Universal.Console.exe",
+        "NanaZip.Universal.Windows.exe",
+        "NanaZip.ZS.Codecs.dll",
+        "resources.pri"
+      ]
+    },
+    {
+      "group": "AAPT",
+      "folder": "aapt",
+      "version": "2.20",
+      "base_url": "https://github.com/Hargriv/h-k-s-binaries/releases/download/binaries/",
+      "files": [
+        "aapt.exe",
+        "aapt2.exe"
+      ]
+    },
+    {
+      "group": "AAPT HKS-Mod",
+      "folder": "aapt",
+      "version": "2.20",
+      "base_url": "https://github.com/Hargriv/h-k-s-binaries/releases/download/binaries/",
+      "files": [
+        "aapt-hksmod.exe",
+        "aapt2-hksmod.exe"
+      ]
+    },
+    {
+      "group": "Certificates",
+      "folder": "cert",
+      "version": "1.0.0",
+      "base_url": "https://github.com/Hargriv/h-k-s-binaries/releases/download/binaries/",
+      "files": [
+        "testkey.x509.pem",
+        "testkey.pk8",
+        "platform.x509.pem",
+        "platform.pk8",
+        "shared.x509.pem",
+        "shared.pk8",
+        "media.x509.pem",
+        "media.pk8"
+      ]
+    },
+    {
+      "group": "Apktool",
+      "folder": "apktool",
+      "version": "3.1.0",
+      "base_url": "https://github.com/Hargriv/h-k-s-binaries/releases/download/binaries/",
+      "files": [
+        "apktool-hksmod_3.1.0.jar"
+      ]
+    },
+    {
+      "group": "Apktool",
+      "folder": "apktool",
+      "version": "3.0.3",
+      "base_url": "https://github.com/Hargriv/h-k-s-binaries/releases/download/binaries/",
+      "files": [
+        "apktool_3.0.3.jar"
+      ]
+    },
+    {
+      "group": "REAndroid",
+      "folder": "reandroid",
+      "version": "1.4.9",
+      "base_url": "https://github.com/Hargriv/h-k-s-binaries/releases/download/binaries/",
+      "files": [
+        "APKEditor-1.4.9.jar"
+      ]
+    },
+    {
+      "group": "Baksmali / Smali",
+      "folder": "smali",
+      "version": "3.0.10",
+      "base_url": "https://github.com/Hargriv/h-k-s-binaries/releases/download/binaries/",
+      "files": [
+        "baksmali-3.0.10-fat-release.jar",
+        "smali-3.0.10-fat-release.jar"
+      ]
+    },
+    {
+      "group": "ZipAlign",
+      "folder": "zipalign",
+      "version": "37",
+      "base_url": "https://github.com/Hargriv/h-k-s-binaries/releases/download/binaries/",
+      "files": [
+        "zipalign.exe"
+      ]
+    },
+    {
+      "group": "ApkSigner",
+      "folder": "apksigner",
+      "version": "37",
+      "base_url": "https://github.com/Hargriv/h-k-s-binaries/releases/download/binaries/",
+      "files": [
+        "apksigner.jar"
+      ]
+    },
+    {
+      "group": "Bundletool",
+      "folder": "bundletool",
+      "version": "1.18.3",
+      "base_url": "https://github.com/Hargriv/h-k-s-binaries/releases/download/binaries/",
+      "files": [
+        "bundletool-all-1.18.3.jar"
+      ]
+    },
+    {
+      "group": "Java Runtime Environment",
+      "folder": "java",
+      "version": "21.0.12.1",
+      "base_url": "https://github.com/Hargriv/h-k-s-binaries/releases/download/binaries/",
+      "files": [
+        "bellsoft-jre21.0.12.1.zip"
+      ]
+    }
+  ]
+}
