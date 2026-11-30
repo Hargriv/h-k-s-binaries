@@ -32,7 +32,7 @@ if ! gh api "repos/${GITHUB_REPOSITORY}/releases/tags/${RELEASE_TAG}" >/dev/null
 fi
 
 # Load existing release asset names and SHA-256 digests from GitHub API
-declare -A remote_digests
+declare -A remote_digests=()
 while IFS=$'\t' read -r asset_name asset_digest; do
     asset_name="${asset_name%$'\r'}"
     asset_digest="${asset_digest%$'\r'}"
@@ -78,7 +78,7 @@ if [ ${#manifests[@]} -eq 0 ]; then
     exit 1
 fi
 
-declare -A upload_queue
+declare -A upload_queue=()
 missing_files=()
 any_manifest_updated=false
 skipped_count=0
