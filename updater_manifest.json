@@ -3,14 +3,14 @@
 	"groups": [
 		{
 			"group": "Update",
-			"sha256": "19568554c1c6ca8b6fea51e536903324ae22cf7508b6ff8c6b15d18b6ddb5490",
+			"sha256": "3f42dbbe9d77cefad06b9ede885e37cccc4d7562b9bdddec356e3626ad1b270a",
 			"version": "3.3",
 			"base_url": "https://github.com/Hargriv/h-k-s-binaries/releases/download/binaries/",
 			"files": [
 				"Update.zip"
 			],
 			"hashes": {
-				"Update.zip": "19568554c1c6ca8b6fea51e536903324ae22cf7508b6ff8c6b15d18b6ddb5490"
+				"Update.zip": "3f42dbbe9d77cefad06b9ede885e37cccc4d7562b9bdddec356e3626ad1b270a"
 			}
 		}
 	]

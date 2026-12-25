@@ -21,18 +21,18 @@
 				"resources.pri"
 			],
 			"hashes": {
-				"K7Base.dll": "6b7903cbadae93f59f6705e73a570da9dee9f76d25879c2e60a5ef1c0b00ea92",
-				"K7User.dll": "916d6ddc18738827921b2ed204c958ebbc4483d8586881a9df8b0f9c5df1052d",
+				"K7Base.dll": "8fb473add9f4112b7747a94210e2dec6a5097a6cb718ef550524bbaf4fc4aa1c",
+				"K7User.dll": "c3b3b8387ad213967528de63105d359b3c21b08974863e0fc9541bd2eefb8303",
 				"Mile.Xaml.Styles.SunValley.xbf": "6eb94171df223b5acb43cf31dd8e295d707277cf5d7a20d2990f77bb8c2e5a40",
-				"NanaZip.Codecs.dll": "6fb3d89f4002890c939c07e311fc940dead1a5b571f3daf70e7535da790b65c5",
-				"NanaZip.Core.Console.sfx": "d891089ab45313e9427cb5794925a3c9421f045a7e57a7c70c4a492700d18b01",
-				"NanaZip.Core.dll": "470e80066760f432bef8893ef416ba79fab6b165fbf3db3c1729bbe2b0feb46a",
-				"NanaZip.Core.Windows.sfx": "efc026b0f7b33cd7318590794518008d51c46bfaa4d764d195f3bddfcdd6e6c1",
-				"NanaZip.Modern.dll": "2aac628a09921b84aec0c731c539ff9ad69e81c95f962609708b5c0b7f220978",
-				"NanaZip.Universal.Console.exe": "06070ca08b3d10e760e8e394a1b6c8ad751aff89f759227ec111b878c12db139",
-				"NanaZip.Universal.Windows.exe": "fe1e38684dcd0ae365a4a9c7baf83b24857cf3e79e8fcda9b3bccde4df0cd448",
-				"NanaZip.ZS.Codecs.dll": "8547b43be561fb283115de6e1183a789050b523255a55fe63f802298e5eff869",
-				"resources.pri": "cbeb240b87da8ead9831930800da11fcb3a6840ac36f72a0513561849c2eddcc"
+				"NanaZip.Codecs.dll": "622f32d71f4dd5bf671f75cd2c6c9e3ab08cb2007f0d2c2ae66e2ee1aadf646a",
+				"NanaZip.Core.Console.sfx": "1ff6476d30a2b9ae078d04c282058b3056d83d338c0182034300b201b1323e7c",
+				"NanaZip.Core.dll": "498b0b8338f876759f0d64b32c6a2d25be0e9affd681508cb635162a4d7be071",
+				"NanaZip.Core.Windows.sfx": "a42be47b3589527b7415c58aa1612f9c2e9eee501ec8fb04244022354919101e",
+				"NanaZip.Modern.dll": "e90c1016a6bd5af87e576718687187ac6d7847e294823c34dda0e1c449f796cc",
+				"NanaZip.Universal.Console.exe": "f71842de1384a6debc8141151cd80e66c02fe7d720dfb68335a905f0aa75b3a4",
+				"NanaZip.Universal.Windows.exe": "704dd4e1e06b7cc348a460c48b1cf16671829b9b870101d88c01adc0f1270a7c",
+				"NanaZip.ZS.Codecs.dll": "704d40be9147613750579c4f9c41548956b468ccd13edbb05ce1142ce17d94c2",
+				"resources.pri": "27b05a61637a5495ded1d13b7b366ff62b84a6c4380b39cd7c8bda1a4794c5a0"
 			}
 		},
 		{
