@@ -4,7 +4,7 @@
 		{
 			"group": "Update",
 			"sha256": "19568554c1c6ca8b6fea51e536903324ae22cf7508b6ff8c6b15d18b6ddb5490",
-			"version": "3.1",
+			"version": "3.3",
 			"base_url": "https://github.com/Hargriv/h-k-s-binaries/releases/download/binaries/",
 			"files": [
 				"Update.zip"
